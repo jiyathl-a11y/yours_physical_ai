@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Futuristic AI Vision | Yours, Physically</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Main Style -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Simple Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Spline 3D Viewer -->
+    <script type="module" src="https://unpkg.com/@splinetool/viewer@1.9.5/build/spline-viewer.js"></script>
+</head>
+<body>
+    <!-- Custom Cursor: White Arrow -->
+    <div class="cursor-arrow" id="cursor-arrow">
+        <svg width="24" height="28" viewBox="0 0 24 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M2 2L2 24L8.5 17.5L13 26.5L16 25L11.5 16H21L2 2Z"
+                  fill="white" stroke="rgba(0,0,0,0.4)" stroke-width="1" stroke-linejoin="round"/>
+        </svg>
+    </div>
+
+    <!-- Background Ambient Glow -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon"><i class="fa-solid fa-microchip"></i></span>
+                Yours, Physically
+            </a>
+            <div class="nav-toggle" id="nav-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <div class="nav-links" id="nav-links">
+                <a href="#capabilities">Capabilities</a>
+                <a href="#oia">Demos</a>
+                <a href="#how-it-works">How It Works</a>
+            </div>
+            <a href="#cta-section" class="nav-cta text-link">Get Started</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="hero" class="hero">
+        <!-- Floating Background Objects for Depth -->
+        <div class="floating-objects">
+            <div class="float-obj obj-1"></div>
+            <div class="float-obj obj-2"></div>
+            <div class="float-obj obj-3"></div>
+        </div>
+
+        <div class="container hero-container">
+            <!-- Left Text Content -->
+            <div class="hero-content-left fade-up">
+                <div class="eyebrow left"><span class="eyebrow-line"></span> Physical AI Unit · Spritle Software</div>
+                <h1 class="hero-title glow-pulse">Robots that can see <br><span class="text-gradient">and
+                        understand.</span></h1>
+                <p class="hero-subtitle glow-pulse">Plug in real-time Vision AI and your robot arm grasps correctly on
+                    the first try: no pre-sorting, no fixed jigs, no cloud dependency, no months-long integration.</p>
+
+                <div class="hero-stats glow-pulse">
+                    <div class="stat-item"><span class="highlight">97.5%+</span> Accuracy</div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item"><span class="highlight">30 ms</span> Latency</div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item"><span class="highlight">30fps</span> Live</div>
+                </div>
+            </div>
+
+            <!-- Right 3D Robot -->
+            <div class="hero-visual-right fade-in delay-1">
+                <div class="spline-wrapper-right">
+                    <spline-viewer url="https://prod.spline.design/Cqmxs90O6xuQVTfA/scene.splinecode"></spline-viewer>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Object Intelligence Section -->
+    <section id="object-intelligence" class="section section-spacing">
+        <div class="container hero-container" style="padding-top: 60px;">
+            <!-- Left Text Content -->
+            <div class="hero-content-left fade-up">
+                <div class="eyebrow left"><span class="eyebrow-line"></span> Object Intelligence</div>
+                <h2 class="object-title">No more failed grasps <br><span
+                        class="text-gradient">on the first pick.</span></h2>
+                <p class="object-subtitle">Most
+                    arms fail when parts arrive out-of-position or mixed with others. Ours runs real-time object
+                    intelligence across cluttered, unstructured environments, classifying, locating, and orienting every
+                    object before the arm moves.</p>
+
+                <ul class="feature-list">
+                    <li><i class="fa-solid fa-check text-gradient" style="font-size: 1.1rem; flex-shrink: 0; padding-top: 4px;"></i> <span>Real-time bounding box detection at 30fps</span></li>
+                    <li><i class="fa-solid fa-check text-gradient" style="font-size: 1.1rem; flex-shrink: 0; padding-top: 4px;"></i> <span>Multi-class object classification</span></li>
+                    <li><i class="fa-solid fa-check text-gradient" style="font-size: 1.1rem; flex-shrink: 0; padding-top: 4px;"></i> <span>6DoF pose estimation & tracking</span></li>
+                    <li><i class="fa-solid fa-check text-gradient" style="font-size: 1.1rem; flex-shrink: 0; padding-top: 4px;"></i> <span>Works with partial occlusion</span></li>
+                </ul>
+            </div>
+
+            <!-- Right Visual Content -->
+            <div class="object-visual fade-in delay-1" style="width: 100%;">
+                <div class="glass-panel video-wrapper" style="overflow: hidden; border-radius: 24px; position: relative;">
+                    <video autoplay loop muted playsinline style="width: 100%; height: auto; display: block; object-fit: cover;">
+                        <source src="media/object_detection.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Precision Depth Section -->
+    <section id="precision-depth" class="section section-spacing dark-alt">
+        <div class="container hero-container" style="padding-top: 60px;">
+            <!-- Left Visual Content -->
+            <div class="object-visual fade-in delay-1" style="width: 100%;">
+                <div class="glass-panel video-wrapper" style="overflow: hidden; border-radius: 24px; position: relative;">
+                    <video autoplay loop muted playsinline style="width: 100%; height: auto; display: block; object-fit: cover;">
+                        <source src="media/bees-eyes.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </div>
+
+            <!-- Right Text Content -->
+            <div class="hero-content-left fade-up">
+                <div class="eyebrow left"><span class="eyebrow-line"></span> Precision Depth</div>
+                <h2 class="object-title">Sub-millimetre accuracy <br><span
+                        class="text-gradient">in real-time.</span></h2>
+                <p class="object-subtitle">See the world in true 3D. Our stereo depth mapping provides dense point clouds with sub-millimetre precision, enabling your robot to grasp and manipulate objects with unprecedented reliability, even in challenging lighting conditions.</p>
+
+                <ul class="feature-list">
+                    <li><i class="fa-solid fa-check text-gradient" style="font-size: 1.1rem; flex-shrink: 0; padding-top: 4px;"></i> <span>Dense stereo depth mapping</span></li>
+                    <li><i class="fa-solid fa-check text-gradient" style="font-size: 1.1rem; flex-shrink: 0; padding-top: 4px;"></i> <span>Sub-millimetre spatial accuracy</span></li>
+                    <li><i class="fa-solid fa-check text-gradient" style="font-size: 1.1rem; flex-shrink: 0; padding-top: 4px;"></i> <span>Works in diverse lighting environments</span></li>
+                    <li><i class="fa-solid fa-check text-gradient" style="font-size: 1.1rem; flex-shrink: 0; padding-top: 4px;"></i> <span>Zero latency depth perception</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Object Intelligence in Action Section -->
+    <section id="oia" class="section section-spacing">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <div class="eyebrow"><span class="eyebrow-line"></span> Object Intelligence in Action <span class="eyebrow-line"></span></div>
+                <h2 class="section-title">Demos that speak louder <br>than slides.</h2>
+                <p class="section-subtitle">Six deployments across manufacturing, logistics, and assembly, captured on production hardware, not a demo rig.</p>
+            </div>
+
+            <div class="oia-grid">
+                <div class="oia-card reveal" style="--index: 1;">
+                    <div class="oia-card-image">
+                        <video class="oia-video" src="media/demo1.mp4" muted loop playsinline preload="metadata"></video>
+                        <div class="oia-play-btn"><i class="fa-solid fa-play"></i></div>
+                        <div class="oia-demo-badge">Demo 01</div>
+                    </div>
+                    <div class="oia-card-body">
+                        <span class="oia-category">Grasp Intelligence</span>
+                        <h4>Bin-picking with zero pre-sorting</h4>
+                        <p>Flexiv arm identifies, poses, and picks randomly oriented gear components from a mixed bin at production speed.</p>
+                    </div>
+                </div>
+
+                <div class="oia-card reveal" style="--index: 2;">
+                    <div class="oia-card-image">
+                        <video class="oia-video" src="media/demo2.mp4" muted loop playsinline preload="metadata"></video>
+                        <div class="oia-play-btn"><i class="fa-solid fa-play"></i></div>
+                        <div class="oia-demo-badge">Demo 02</div>
+                    </div>
+                    <div class="oia-card-body">
+                        <span class="oia-category">Quality Control</span>
+                        <h4>Real-time defect detection</h4>
+                        <p>Sub-millimetre anomaly detection on PCBs and machined parts. Flags defects before they reach assembly.</p>
+                    </div>
+                </div>
+
+                <div class="oia-card reveal" style="--index: 3;">
+                    <div class="oia-card-image">
+                        <video class="oia-video" src="media/demo3.mp4" muted loop playsinline preload="metadata"></video>
+                        <div class="oia-play-btn"><i class="fa-solid fa-play"></i></div>
+                        <div class="oia-demo-badge">Demo 03</div>
+                    </div>
+                    <div class="oia-card-body">
+                        <span class="oia-category">Assembly Assist</span>
+                        <h4>Guided assembly with pose feedback</h4>
+                        <p>6DoF pose loop guides the arm through multi-step assemblies with sub-mm placement accuracy.</p>
+                    </div>
+                </div>
+
+                <div class="oia-card reveal" style="--index: 4;">
+                    <div class="oia-card-image">
+                        <video class="oia-video" src="media/demo4.webm" muted loop playsinline preload="metadata"></video>
+                        <div class="oia-play-btn"><i class="fa-solid fa-play"></i></div>
+                        <div class="oia-demo-badge">Demo 04</div>
+                    </div>
+                    <div class="oia-card-body">
+                        <span class="oia-category">Multi-object Tracking</span>
+                        <h4>Simultaneous tracking of objects</h4>
+                        <p>Real-time tracking of multiple parts on a moving conveyor, tracking ID, class, and 3D position maintained continuously.</p>
+                    </div>
+                </div>
+
+                <div class="oia-card reveal" style="--index: 5;">
+                    <div class="oia-card-image">
+                        <video class="oia-video" src="media/demo5.mp4" muted loop playsinline preload="metadata"></video>
+                        <div class="oia-play-btn"><i class="fa-solid fa-play"></i></div>
+                        <div class="oia-demo-badge">Demo 05</div>
+                    </div>
+                    <div class="oia-card-body">
+                        <span class="oia-category">Human-Robot Safety</span>
+                        <h4>Shared workspace collision avoidance</h4>
+                        <p>Detects human presence and intent in real time. Robot speed and trajectory adapt automatically within 8ms.</p>
+                    </div>
+                </div>
+
+                <div class="oia-card reveal" style="--index: 6;">
+                    <div class="oia-card-image">
+                        <video class="oia-video" src="media/demo6.mp4" muted loop playsinline preload="metadata"></video>
+                        <div class="oia-play-btn"><i class="fa-solid fa-play"></i></div>
+                        <div class="oia-demo-badge">Demo 06</div>
+                    </div>
+                    <div class="oia-card-body">
+                        <span class="oia-category">Warehouse Logistics</span>
+                        <h4>Pallet depalletising in unstructured stacks</h4>
+                        <p>Vision AI identifies package types, orientations, and stacking order in real time, with no fixed pallet format required.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Capabilities Section -->
+    <section id="capabilities" class="section section-spacing dark-alt">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <div class="eyebrow"><span class="eyebrow-line"></span> What We Deliver <span class="eyebrow-line"></span></div>
+                <h2 class="section-title">Everything your robot needs to <br><span class="text-gradient">see, decide, and act.</span></h2>
+                <p class="section-subtitle">Six capabilities. One unit. Camera feed to grasp command,<br>entirely onboard, no cloud round-trip.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card glass-panel reveal" style="--index: 1;">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-cubes"></i>
+                    </div>
+                    <h3>Object Detection</h3>
+                    <p>Real-time multi-class detection at 60fps. Identifies and classifies every object in the workspace with bounding boxes and confidence scores.</p>
+                </div>
+
+                <div class="feature-card glass-panel reveal" style="--index: 2;">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-layer-group"></i>
+                    </div>
+                    <h3>Depth Perception</h3>
+                    <p>Sub-millimetre stereo depth maps in real time. Enables grasps and placements that work in production — not just in the lab.</p>
+                </div>
+
+                <div class="feature-card glass-panel reveal" style="--index: 3;">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-arrows-up-down-left-right"></i>
+                    </div>
+                    <h3>6DoF Pose Estimation</h3>
+                    <p>Full 6-degree-of-freedom tracking of objects and end-effectors. Tells the robot not just where an object is — but exactly how it's oriented.</p>
+                </div>
+
+                <div class="feature-card glass-panel reveal" style="--index: 4;">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-microchip"></i>
+                    </div>
+                    <h3>Edge Inference</h3>
+                    <p>All models run onboard. No cloud, no latency penalty, no data egress. Optimised for NVIDIA Jetson and Hailo. Works fully air-gapped.</p>
+                </div>
+
+                <div class="feature-card glass-panel reveal" style="--index: 5;">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-network-wired"></i>
+                    </div>
+                    <h3>ROS2 Integration</h3>
+                    <p>Native ROS2 nodes out of the box. Publishes object poses, depth clouds, and detection streams directly to your robot's topic graph.</p>
+                </div>
+
+                <div class="feature-card glass-panel reveal" style="--index: 6;">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+                    <h3>Last-Mile Integration</h3>
+                    <p>Mounts on Flexiv, UR, Fanuc, KUKA and more. Full SDK. From unboxing to running inference on your arm: measured in hours, not months.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="section section-spacing">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <div class="eyebrow"><span class="eyebrow-line"></span> How It Works <span class="eyebrow-line"></span></div>
+                <h2 class="section-title">From camera to command <br><span class="text-gradient">in four steps.</span></h2>
+                <p class="section-subtitle">Most robots are blind. They follow fixed coordinates regardless of what's in front of them. We close the loop: camera feed in, pick command out, in under 5ms.</p>
+            </div>
+
+            <!-- 3 Step Cards -->
+            <div class="hiw-grid reveal">
+                <div class="hiw-card glass-panel">
+                    <div class="hiw-step-label"><span class="eyebrow-line"></span> Step 01 / Vision Layer</div>
+                    <div class="hiw-icon"><i class="fa-solid fa-crosshairs"></i></div>
+                    <h3>Perceive</h3>
+                    <p>Stereo cameras and structured light build a continuous 3D scene model — capturing geometry, depth, texture, and reflectance in real time. Not just a colour pattern. Full spatial understanding.</p>
+                </div>
+
+                <div class="hiw-card glass-panel">
+                    <div class="hiw-step-label"><span class="eyebrow-line"></span> Step 02 / Intelligence Layer</div>
+                    <div class="hiw-icon"><i class="fa-solid fa-brain"></i></div>
+                    <h3>Understand</h3>
+                    <p>Object Intelligence classifies every item — known or unknown — without prior training. The system analyses an object's shape, orientation, and grasp affordances within milliseconds, adapting on the fly.</p>
+                </div>
+
+                <div class="hiw-card glass-panel">
+                    <div class="hiw-step-label"><span class="eyebrow-line"></span> Step 03 / Decision Layer</div>
+                    <div class="hiw-icon"><i class="fa-solid fa-computer-mouse"></i></div>
+                    <h3>Decide</h3>
+                    <p>Edge inference computes grasp vectors, pick coordinates, and approach angles — all onboard, no cloud round-trip. Structured outputs ready for your robot's control system in under 5ms.</p>
+                </div>
+            </div>
+
+            <!-- Step 04 Dark Panel -->
+            <div class="hiw-panel glass-panel reveal">
+                <div class="hiw-terminal">
+                    <div class="hiw-terminal-bar">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="hiw-terminal-title">objectmind_sdk — robot_arm_01</span>
+                    </div>
+                    <div class="hiw-terminal-body">
+                        <p><span class="t-prompt">&gt;</span> Connecting to arm controller...</p>
+                        <p><span class="t-success">✓</span> Connected. Stream active @ 60Hz</p>
+                        <br>
+                        <p><span class="t-prompt">&gt;</span> Running inference...</p>
+                        <p><span class="t-success">✓</span> 3 objects detected <span class="t-bracket">[gear, bolt, casing]</span></p>
+                        <br>
+                        <p><span class="t-prompt">&gt;</span> Computing grasp vector...</p>
+                        <p><span class="t-success">✓</span> Grasp: <span class="t-bracket">[x:214.3, y:88.1, z:42.7]</span> θ:23°</p>
+                        <p><span class="t-success">✓</span> Arm executing pick sequence...</p>
+                        <p><span class="t-prompt">&gt;</span> <span class="t-cursor">|</span></p>
+                    </div>
+                </div>
+                <div class="hiw-panel-content">
+                    <div class="hiw-step-label"><span class="eyebrow-line"></span> Step 04 / Action Intelligence</div>
+                    <h2 class="hiw-panel-title">Decisions,<br>Executed.</h2>
+                    <p>Structured outputs feed directly into robot control systems via our low-latency API. Pick coordinates, grasp vectors, and object metadata, streamed at 60Hz, no middleware, no mapping layer.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="cta-section" class="section section-spacing text-center">
+        <div class="container">
+            <div class="cta-card glass-panel reveal">
+                <div class="eyebrow"><span class="eyebrow-line"></span> Get Started <span class="eyebrow-line"></span></div>
+                <h2 class="section-title">See your part get picked, <span class="text-gradient">live.</span></h2>
+                <p class="section-subtitle">We run the demo on a real robot arm. Bring a part number or just curiosity.
+                    No deck. No SDRs. You talk directly with the engineers.</p>
+                <p class="cta-respond-note">Typically responds within one business day</p>
+                <form class="cta-form" onsubmit="return false;">
+                    <div class="cta-input-wrapper">
+                        <input type="email" class="cta-email-input" placeholder="your@email.com" />
+                        <button type="submit" class="cta-submit-btn">Reserve My Demo Slot &rarr;</button>
+                    </div>
+                </form>
+                <p class="subtext mt-2">No spam, ever. We typically respond within 8hrs or less on business days.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-icon"><i class="fa-solid fa-microchip"></i></span> Yours, Physically
+                </div>
+                <div class="footer-links">
+                    <a href="#how-it-works">How It Works</a>
+                    <a href="#capabilities">Capabilities</a>
+                    <a href="#demos">Demos</a>
+                </div>
+            </div>
+            <div class="footer-bottom text-center">
+                <p>&copy; 2026 Spritle Software. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <!-- Custom Cursor Script -->
+    <script>
+        const arrow = document.getElementById('cursor-arrow');
+
+        document.addEventListener('mousemove', e => {
+            arrow.style.left = e.clientX + 'px';
+            arrow.style.top  = e.clientY + 'px';
+        });
+
+        const interactives = document.querySelectorAll('a, button, .btn-primary, .nav-toggle, .demo-card, .feature-card');
+        interactives.forEach(el => {
+            el.addEventListener('mouseenter', () => arrow.classList.add('hover'));
+            el.addEventListener('mouseleave', () => arrow.classList.remove('hover'));
+        });
+    </script>
+</body>
+
+</html>
